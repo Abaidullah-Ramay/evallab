@@ -196,8 +196,7 @@ engineering story is in [docs/CASE_STUDY.md](docs/CASE_STUDY.md), and the build 
 decisions are in [docs/BUILD_STATUS.md](docs/BUILD_STATUS.md).
 
 CI (`.github/workflows/ci.yml`) runs the same checks plus the demo gate, the API smoke and a
-Docker build, with no secrets and no paid calls. It has not run on GitHub yet, because the
-repo has not been pushed.
+Docker build, with no secrets and no paid calls. First run on GitHub (2026-12-23): both jobs passed.
 
 ## Live mode (Anthropic)
 

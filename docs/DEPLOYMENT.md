@@ -1,6 +1,6 @@
 # Deployment and operations
 
-> **Status: not deployed.** EvalLab has been run locally (uv) and as a local Docker Compose
+> **Status: not deployed.** The source is on GitHub, but EvalLab has been run only locally (uv) and as a local Docker Compose
 > stack on loopback ports. It has not been deployed to any hosted environment.
 
 ## Requirements
@@ -93,5 +93,5 @@ the source of truth, and the SQLite file is an index of them.
 
 `.github/workflows/ci.yml` runs on push and pull request: locked install, dataset check, ruff,
 mypy, pytest (the live test skips), the fixture demo gate, the API smoke against a real server,
-and a Docker build. It makes no paid or external model calls and needs no secrets. The workflow
-has not run on GitHub yet, because the repo has not been pushed.
+and a Docker build. It makes no paid or external model calls and needs no secrets. Both jobs passed on
+the first GitHub run (2026-12-23).

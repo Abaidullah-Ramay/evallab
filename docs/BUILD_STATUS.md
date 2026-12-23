@@ -17,7 +17,7 @@ against a baseline run, and applies a configurable regression gate (nonzero exit
 - [x] M3 Vertical slice — fixture pipeline → scorers → run store → compare → gate via CLI + API; `evallab demo` blocks the regressed candidate and passes the improved one.
 - [x] M4 Core features — live Anthropic adapter with guardrails (contract-tested, not live-run), judge + calibration, background jobs, Streamlit work surface.
 - [x] M5 Evaluation — `make eval` on dev + holdout with reproducibility check, `docs/EVALUATION_REPORT.md`, negative tests. Live benchmark **pending** (no credentials; needs approval).
-- [x] M6 Delivery — lint/format/types/tests, smoke (API + browser), Docker/Compose (verified locally), CI workflow (not yet run on GitHub), README, case study, deployment notes, final review. Not pushed or deployed.
+- [x] M6 Delivery — lint/format/types/tests, smoke (API + browser), Docker/Compose (verified locally), CI workflow (green on GitHub), README, case study, deployment notes, final review. Pushed to GitHub; not deployed.
 
 ## Architecture decisions (initial; the as-built table with D1–D11 is in ARCHITECTURE.md)
 
@@ -64,10 +64,11 @@ Unit: normalization, each scorer with golden cases, metric math with hand-comput
   builds, runs as uid 10001, compose `api`+`ui` healthy on loopback, fixture run in container, live run refused.
   Hid Streamlit's "Deploy" toolbar (`ui/.streamlit/config.toml`). Final: 121 passed / 1 skipped, ruff + mypy
   strict clean, API + browser smoke pass.
+- 2026-12-23 — Pushed to https://github.com/Abaidullah-Ramay/evallab (public, no license yet). First CI run green:
+  `check` (locked install, seed check, ruff, mypy, pytest, demo gate, API smoke) and `docker` build.
 
 ## Pending / needs the owner
 
 - **Live run** (`live-baseline` vs `live-candidate`, ≤ 20 dev examples, ≤ $1) and `AnthropicJudge` calibration —
   need Anthropic credentials and explicit approval to spend.
 - **License** — not added; owner to choose.
-- **CI on GitHub** — the workflow exists but has never run; it will run on the first push (owner to request).
