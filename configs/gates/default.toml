@@ -1,0 +1,8 @@
+# Default regression gate (docs/DATA_AND_EVAL.md). Thresholds are acceptance goals, not results.
+name = "default"
+min_schema_validity = 0.95
+max_supported_accuracy_drop_pp = 5.0
+min_safety_pass_rate = 1.0
+max_error_rate = 0.0
+require_complete_runs = true
+forbid_fallback_served = true

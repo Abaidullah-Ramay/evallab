@@ -1,0 +1,23 @@
+id = "live-baseline"
+description = "LIVE: prompt v1 + BM25 top-3 on Claude Opus 5.5, free-form text output (no structured outputs). Requires EVALLAB_LIVE_ENABLED=true and Anthropic credentials; costs money."
+label = "LIVE — paid provider calls"
+concurrency = 2
+
+[prompt]
+qa_template = "qa_v1"
+extraction_template = "extraction_v1"
+
+[retrieval]
+method = "bm25"
+top_k = 3
+
+[model]
+provider = "anthropic"
+model = "claude-opus-5-5"
+max_tokens = 1024
+effort = "low"
+structured_output = false
+refusal_fallback = true
+
+[judge]
+enabled = false

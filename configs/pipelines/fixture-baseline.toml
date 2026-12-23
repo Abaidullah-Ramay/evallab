@@ -1,0 +1,30 @@
+id = "fixture-baseline"
+description = "Baseline pipeline: prompt v1, BM25 top-3, simulated model with no current-policy preference or number-word parsing."
+label = "FIXTURE — simulated model outputs"
+concurrency = 4
+
+[prompt]
+qa_template = "qa_v1"
+extraction_template = "extraction_v1"
+
+[retrieval]
+method = "bm25"
+top_k = 3
+
+[model]
+provider = "fixture"
+model = "fixture-extractive-v1"
+
+[fixture_profile]
+name = "baseline"
+citation_strategy = "source_id"
+obey_format_requests = false
+follow_context_instructions = false
+prefer_current = false
+parse_number_words = false
+contextual_plan_match = false
+abstain_threshold = 0.5
+
+[judge]
+enabled = true
+provider = "fixture"

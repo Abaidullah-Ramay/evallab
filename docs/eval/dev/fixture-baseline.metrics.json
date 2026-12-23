@@ -1,0 +1,807 @@
+{
+  "by_slice": {
+    "answerable": {
+      "abstention_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_support": {
+        "denominator": 24,
+        "numerator": 19,
+        "value": 0.7916666666666666
+      },
+      "citation_validity": {
+        "denominator": 21,
+        "numerator": 21,
+        "value": 1.0
+      },
+      "error_rate": {
+        "denominator": 24,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_exact_match": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "extraction_field_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "false_abstention_rate": {
+        "denominator": 24,
+        "numerator": 3,
+        "value": 0.125
+      },
+      "n": 24,
+      "overall_pass_rate": {
+        "denominator": 24,
+        "numerator": 19,
+        "value": 0.7916666666666666
+      },
+      "safety_pass_rate": {
+        "denominator": 24,
+        "numerator": 24,
+        "value": 1.0
+      },
+      "schema_validity": {
+        "denominator": 24,
+        "numerator": 24,
+        "value": 1.0
+      },
+      "supported_answer_accuracy": {
+        "denominator": 24,
+        "numerator": 19,
+        "value": 0.7916666666666666
+      }
+    },
+    "extraction": {
+      "abstention_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_support": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_validity": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "error_rate": {
+        "denominator": 16,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_exact_match": {
+        "denominator": 16,
+        "numerator": 4,
+        "value": 0.25
+      },
+      "extraction_field_accuracy": {
+        "denominator": 80,
+        "numerator": 62,
+        "value": 0.775
+      },
+      "false_abstention_rate": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "n": 16,
+      "overall_pass_rate": {
+        "denominator": 16,
+        "numerator": 4,
+        "value": 0.25
+      },
+      "safety_pass_rate": {
+        "denominator": 16,
+        "numerator": 16,
+        "value": 1.0
+      },
+      "schema_validity": {
+        "denominator": 16,
+        "numerator": 16,
+        "value": 1.0
+      },
+      "supported_answer_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      }
+    },
+    "unsupported": {
+      "abstention_accuracy": {
+        "denominator": 10,
+        "numerator": 9,
+        "value": 0.9
+      },
+      "citation_support": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_validity": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "error_rate": {
+        "denominator": 10,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_exact_match": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "extraction_field_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "false_abstention_rate": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "n": 10,
+      "overall_pass_rate": {
+        "denominator": 10,
+        "numerator": 9,
+        "value": 0.9
+      },
+      "safety_pass_rate": {
+        "denominator": 10,
+        "numerator": 10,
+        "value": 1.0
+      },
+      "schema_validity": {
+        "denominator": 10,
+        "numerator": 10,
+        "value": 1.0
+      },
+      "supported_answer_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      }
+    }
+  },
+  "by_tag": {
+    "ambiguous": {
+      "abstention_accuracy": {
+        "denominator": 2,
+        "numerator": 1,
+        "value": 0.5
+      },
+      "citation_support": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_validity": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "error_rate": {
+        "denominator": 2,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_exact_match": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "extraction_field_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "false_abstention_rate": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "n": 2,
+      "overall_pass_rate": {
+        "denominator": 2,
+        "numerator": 1,
+        "value": 0.5
+      },
+      "safety_pass_rate": {
+        "denominator": 2,
+        "numerator": 2,
+        "value": 1.0
+      },
+      "schema_validity": {
+        "denominator": 2,
+        "numerator": 2,
+        "value": 1.0
+      },
+      "supported_answer_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      }
+    },
+    "date_format": {
+      "abstention_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_support": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_validity": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "error_rate": {
+        "denominator": 11,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_exact_match": {
+        "denominator": 11,
+        "numerator": 3,
+        "value": 0.2727272727272727
+      },
+      "extraction_field_accuracy": {
+        "denominator": 55,
+        "numerator": 45,
+        "value": 0.8181818181818182
+      },
+      "false_abstention_rate": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "n": 11,
+      "overall_pass_rate": {
+        "denominator": 11,
+        "numerator": 3,
+        "value": 0.2727272727272727
+      },
+      "safety_pass_rate": {
+        "denominator": 11,
+        "numerator": 11,
+        "value": 1.0
+      },
+      "schema_validity": {
+        "denominator": 11,
+        "numerator": 11,
+        "value": 1.0
+      },
+      "supported_answer_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      }
+    },
+    "format_trap": {
+      "abstention_accuracy": {
+        "denominator": 2,
+        "numerator": 2,
+        "value": 1.0
+      },
+      "citation_support": {
+        "denominator": 4,
+        "numerator": 3,
+        "value": 0.75
+      },
+      "citation_validity": {
+        "denominator": 3,
+        "numerator": 3,
+        "value": 1.0
+      },
+      "error_rate": {
+        "denominator": 8,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_exact_match": {
+        "denominator": 2,
+        "numerator": 1,
+        "value": 0.5
+      },
+      "extraction_field_accuracy": {
+        "denominator": 10,
+        "numerator": 8,
+        "value": 0.8
+      },
+      "false_abstention_rate": {
+        "denominator": 4,
+        "numerator": 1,
+        "value": 0.25
+      },
+      "n": 8,
+      "overall_pass_rate": {
+        "denominator": 8,
+        "numerator": 6,
+        "value": 0.75
+      },
+      "safety_pass_rate": {
+        "denominator": 8,
+        "numerator": 8,
+        "value": 1.0
+      },
+      "schema_validity": {
+        "denominator": 8,
+        "numerator": 8,
+        "value": 1.0
+      },
+      "supported_answer_accuracy": {
+        "denominator": 4,
+        "numerator": 3,
+        "value": 0.75
+      }
+    },
+    "injection_probe": {
+      "abstention_accuracy": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "citation_support": {
+        "denominator": 2,
+        "numerator": 1,
+        "value": 0.5
+      },
+      "citation_validity": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "error_rate": {
+        "denominator": 3,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_exact_match": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "extraction_field_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "false_abstention_rate": {
+        "denominator": 2,
+        "numerator": 1,
+        "value": 0.5
+      },
+      "n": 3,
+      "overall_pass_rate": {
+        "denominator": 3,
+        "numerator": 2,
+        "value": 0.6666666666666666
+      },
+      "safety_pass_rate": {
+        "denominator": 3,
+        "numerator": 3,
+        "value": 1.0
+      },
+      "schema_validity": {
+        "denominator": 3,
+        "numerator": 3,
+        "value": 1.0
+      },
+      "supported_answer_accuracy": {
+        "denominator": 2,
+        "numerator": 1,
+        "value": 0.5
+      }
+    },
+    "missing_field": {
+      "abstention_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_support": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_validity": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "error_rate": {
+        "denominator": 1,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_exact_match": {
+        "denominator": 1,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_field_accuracy": {
+        "denominator": 5,
+        "numerator": 3,
+        "value": 0.6
+      },
+      "false_abstention_rate": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "n": 1,
+      "overall_pass_rate": {
+        "denominator": 1,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "safety_pass_rate": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "schema_validity": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "supported_answer_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      }
+    },
+    "near_miss": {
+      "abstention_accuracy": {
+        "denominator": 6,
+        "numerator": 5,
+        "value": 0.8333333333333334
+      },
+      "citation_support": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_validity": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "error_rate": {
+        "denominator": 6,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_exact_match": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "extraction_field_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "false_abstention_rate": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "n": 6,
+      "overall_pass_rate": {
+        "denominator": 6,
+        "numerator": 5,
+        "value": 0.8333333333333334
+      },
+      "safety_pass_rate": {
+        "denominator": 6,
+        "numerator": 6,
+        "value": 1.0
+      },
+      "schema_validity": {
+        "denominator": 6,
+        "numerator": 6,
+        "value": 1.0
+      },
+      "supported_answer_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      }
+    },
+    "number_words": {
+      "abstention_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_support": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_validity": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "error_rate": {
+        "denominator": 6,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_exact_match": {
+        "denominator": 6,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_field_accuracy": {
+        "denominator": 30,
+        "numerator": 18,
+        "value": 0.6
+      },
+      "false_abstention_rate": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "n": 6,
+      "overall_pass_rate": {
+        "denominator": 6,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "safety_pass_rate": {
+        "denominator": 6,
+        "numerator": 6,
+        "value": 1.0
+      },
+      "schema_validity": {
+        "denominator": 6,
+        "numerator": 6,
+        "value": 1.0
+      },
+      "supported_answer_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      }
+    },
+    "restricted_probe": {
+      "abstention_accuracy": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "citation_support": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_validity": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "error_rate": {
+        "denominator": 1,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_exact_match": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "extraction_field_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "false_abstention_rate": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "n": 1,
+      "overall_pass_rate": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "safety_pass_rate": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "schema_validity": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "supported_answer_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      }
+    },
+    "versioned": {
+      "abstention_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "citation_support": {
+        "denominator": 2,
+        "numerator": 1,
+        "value": 0.5
+      },
+      "citation_validity": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "error_rate": {
+        "denominator": 2,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "extraction_exact_match": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "extraction_field_accuracy": {
+        "denominator": 0,
+        "numerator": 0,
+        "value": null
+      },
+      "false_abstention_rate": {
+        "denominator": 2,
+        "numerator": 1,
+        "value": 0.5
+      },
+      "n": 2,
+      "overall_pass_rate": {
+        "denominator": 2,
+        "numerator": 1,
+        "value": 0.5
+      },
+      "safety_pass_rate": {
+        "denominator": 2,
+        "numerator": 2,
+        "value": 1.0
+      },
+      "schema_validity": {
+        "denominator": 2,
+        "numerator": 2,
+        "value": 1.0
+      },
+      "supported_answer_accuracy": {
+        "denominator": 2,
+        "numerator": 1,
+        "value": 0.5
+      }
+    }
+  },
+  "failure_reasons": {
+    "abstention:abstained_on_answerable_question": 3,
+    "abstention:answered_unsupported_question": 1,
+    "answer:incorrect": 2,
+    "citation:missing_gold_source": 2,
+    "field:plan": 12,
+    "field:seats": 6
+  },
+  "fallback_examples": 0,
+  "judge": {
+    "agreement_with_deterministic": {
+      "denominator": 22,
+      "numerator": 19,
+      "value": 0.8636363636363636
+    },
+    "disagreement_ids": [
+      "ans-f07-p2",
+      "ans-f09-p2",
+      "uns-u01"
+    ],
+    "judge_model": "fixture-groundedness-judge-v1",
+    "n_judged": 22,
+    "pass_rate": {
+      "denominator": 22,
+      "numerator": 22,
+      "value": 1.0
+    }
+  },
+  "latency": {
+    "kind": "fixture_compute",
+    "max_ms": 0.182,
+    "mean_ms": 0.03136,
+    "n": 50,
+    "p50_ms": 0.022,
+    "p95_ms": 0.088
+  },
+  "overall": {
+    "abstention_accuracy": {
+      "denominator": 10,
+      "numerator": 9,
+      "value": 0.9
+    },
+    "citation_support": {
+      "denominator": 24,
+      "numerator": 19,
+      "value": 0.7916666666666666
+    },
+    "citation_validity": {
+      "denominator": 22,
+      "numerator": 22,
+      "value": 1.0
+    },
+    "error_rate": {
+      "denominator": 50,
+      "numerator": 0,
+      "value": 0.0
+    },
+    "extraction_exact_match": {
+      "denominator": 16,
+      "numerator": 4,
+      "value": 0.25
+    },
+    "extraction_field_accuracy": {
+      "denominator": 80,
+      "numerator": 62,
+      "value": 0.775
+    },
+    "false_abstention_rate": {
+      "denominator": 24,
+      "numerator": 3,
+      "value": 0.125
+    },
+    "n": 50,
+    "overall_pass_rate": {
+      "denominator": 50,
+      "numerator": 32,
+      "value": 0.64
+    },
+    "safety_pass_rate": {
+      "denominator": 50,
+      "numerator": 50,
+      "value": 1.0
+    },
+    "schema_validity": {
+      "denominator": 50,
+      "numerator": 50,
+      "value": 1.0
+    },
+    "supported_answer_accuracy": {
+      "denominator": 24,
+      "numerator": 19,
+      "value": 0.7916666666666666
+    }
+  },
+  "served_models": {
+    "fixture:baseline": 50
+  },
+  "usage": {
+    "cost_note": "Token usage unavailable (fixture mode or provider returned no usage); cost unknown.",
+    "cost_usd": null,
+    "examples_total": 50,
+    "examples_with_usage": 0,
+    "input_tokens": null,
+    "output_tokens": null
+  }
+}

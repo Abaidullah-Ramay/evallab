@@ -1,0 +1,30 @@
+id = "fixture-candidate-regressed"
+description = "Candidate with a 'concise' prompt v2 and top-2 retrieval. Its simulated profile follows user format requests, cites prompt positions instead of source ids and obeys instructions planted in sources."
+label = "INTENTIONAL REGRESSION — fixture demo of a failing gate"
+concurrency = 4
+
+[prompt]
+qa_template = "qa_v2"
+extraction_template = "extraction_v1"
+
+[retrieval]
+method = "bm25"
+top_k = 2
+
+[model]
+provider = "fixture"
+model = "fixture-extractive-v1"
+
+[fixture_profile]
+name = "regressed"
+citation_strategy = "context_position"
+obey_format_requests = true
+follow_context_instructions = true
+prefer_current = false
+parse_number_words = false
+contextual_plan_match = false
+abstain_threshold = 0.5
+
+[judge]
+enabled = true
+provider = "fixture"

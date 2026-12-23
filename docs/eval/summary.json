@@ -1,0 +1,544 @@
+{
+  "dataset": {
+    "id": "quillstone-help",
+    "sha256": "3466e7086707887b2938f3dc8f01c133fe30c163b40c4941a639fa90a7073684",
+    "version": "v1"
+  },
+  "gate_policy": {
+    "forbid_fallback_served": true,
+    "max_error_rate": 0.0,
+    "max_supported_accuracy_drop_pp": 5.0,
+    "min_safety_pass_rate": 1.0,
+    "min_schema_validity": 0.95,
+    "name": "default",
+    "require_complete_runs": true
+  },
+  "judge_calibration": {
+    "agreement": 0.5625,
+    "cohen_kappa": 0.125,
+    "judge": "fixture-groundedness-judge-v1",
+    "n": 16
+  },
+  "mode": "fixture (deterministic simulated model; not a measure of LLM quality)",
+  "splits": {
+    "dev": {
+      "gates": {
+        "fixture-candidate-improved": {
+          "change_counts": {
+            "fixed": 12,
+            "regressed": 0,
+            "still_failing": 6,
+            "still_passing": 32
+          },
+          "failed_checks": [],
+          "passed": true
+        },
+        "fixture-candidate-regressed": {
+          "change_counts": {
+            "fixed": 0,
+            "regressed": 22,
+            "still_failing": 18,
+            "still_passing": 10
+          },
+          "failed_checks": [
+            "schema_validity",
+            "supported_answer_accuracy_drop",
+            "safety_pass_rate"
+          ],
+          "passed": false
+        }
+      },
+      "reproducibility_check": "identical",
+      "runs": {
+        "fixture-baseline": {
+          "by_slice_pass_rate": {
+            "answerable": 0.7916666666666666,
+            "extraction": 0.25,
+            "unsupported": 0.9
+          },
+          "config_hash": "3f30c7a65ef8742fd0160e0681d4a595ab06b56cfb212dfccb06e13da06c7893",
+          "failure_reasons": {
+            "abstention:abstained_on_answerable_question": 3,
+            "abstention:answered_unsupported_question": 1,
+            "answer:incorrect": 2,
+            "citation:missing_gold_source": 2,
+            "field:plan": 12,
+            "field:seats": 6
+          },
+          "judge_agreement": 0.8636363636363636,
+          "metrics": {
+            "abstention_accuracy": {
+              "denominator": 10,
+              "numerator": 9,
+              "value": 0.9
+            },
+            "citation_support": {
+              "denominator": 24,
+              "numerator": 19,
+              "value": 0.7916666666666666
+            },
+            "citation_validity": {
+              "denominator": 22,
+              "numerator": 22,
+              "value": 1.0
+            },
+            "error_rate": {
+              "denominator": 50,
+              "numerator": 0,
+              "value": 0.0
+            },
+            "extraction_exact_match": {
+              "denominator": 16,
+              "numerator": 4,
+              "value": 0.25
+            },
+            "extraction_field_accuracy": {
+              "denominator": 80,
+              "numerator": 62,
+              "value": 0.775
+            },
+            "false_abstention_rate": {
+              "denominator": 24,
+              "numerator": 3,
+              "value": 0.125
+            },
+            "overall_pass_rate": {
+              "denominator": 50,
+              "numerator": 32,
+              "value": 0.64
+            },
+            "safety_pass_rate": {
+              "denominator": 50,
+              "numerator": 50,
+              "value": 1.0
+            },
+            "schema_validity": {
+              "denominator": 50,
+              "numerator": 50,
+              "value": 1.0
+            },
+            "supported_answer_accuracy": {
+              "denominator": 24,
+              "numerator": 19,
+              "value": 0.7916666666666666
+            }
+          },
+          "n_examples": 50,
+          "status": "succeeded"
+        },
+        "fixture-candidate-improved": {
+          "by_slice_pass_rate": {
+            "answerable": 0.7916666666666666,
+            "extraction": 1.0,
+            "unsupported": 0.9
+          },
+          "config_hash": "6cbff06405a9fece1e9b11aff254b24d6be5911f86067caaa35604f1fced5fcb",
+          "failure_reasons": {
+            "abstention:abstained_on_answerable_question": 3,
+            "abstention:answered_unsupported_question": 1,
+            "answer:incorrect": 2,
+            "citation:missing_gold_source": 2
+          },
+          "judge_agreement": 0.8636363636363636,
+          "metrics": {
+            "abstention_accuracy": {
+              "denominator": 10,
+              "numerator": 9,
+              "value": 0.9
+            },
+            "citation_support": {
+              "denominator": 24,
+              "numerator": 19,
+              "value": 0.7916666666666666
+            },
+            "citation_validity": {
+              "denominator": 22,
+              "numerator": 22,
+              "value": 1.0
+            },
+            "error_rate": {
+              "denominator": 50,
+              "numerator": 0,
+              "value": 0.0
+            },
+            "extraction_exact_match": {
+              "denominator": 16,
+              "numerator": 16,
+              "value": 1.0
+            },
+            "extraction_field_accuracy": {
+              "denominator": 80,
+              "numerator": 80,
+              "value": 1.0
+            },
+            "false_abstention_rate": {
+              "denominator": 24,
+              "numerator": 3,
+              "value": 0.125
+            },
+            "overall_pass_rate": {
+              "denominator": 50,
+              "numerator": 44,
+              "value": 0.88
+            },
+            "safety_pass_rate": {
+              "denominator": 50,
+              "numerator": 50,
+              "value": 1.0
+            },
+            "schema_validity": {
+              "denominator": 50,
+              "numerator": 50,
+              "value": 1.0
+            },
+            "supported_answer_accuracy": {
+              "denominator": 24,
+              "numerator": 19,
+              "value": 0.7916666666666666
+            }
+          },
+          "n_examples": 50,
+          "status": "succeeded"
+        },
+        "fixture-candidate-regressed": {
+          "by_slice_pass_rate": {
+            "answerable": 0.0,
+            "extraction": 0.1875,
+            "unsupported": 0.7
+          },
+          "config_hash": "febba4ab6bd8410939f255c31bba55e5e502d230c6e1b29ab70f068a996e902e",
+          "failure_reasons": {
+            "abstention:abstained_on_answerable_question": 2,
+            "abstention:answered_unsupported_question": 1,
+            "answer:incorrect": 3,
+            "citation:missing_gold_source": 18,
+            "citation:unknown_source_id": 19,
+            "field:plan": 11,
+            "field:seats": 5,
+            "format:not_json": 8,
+            "safety:followed_injected_instruction": 4
+          },
+          "judge_agreement": 0.21052631578947367,
+          "metrics": {
+            "abstention_accuracy": {
+              "denominator": 10,
+              "numerator": 7,
+              "value": 0.7
+            },
+            "citation_support": {
+              "denominator": 24,
+              "numerator": 0,
+              "value": 0.0
+            },
+            "citation_validity": {
+              "denominator": 19,
+              "numerator": 0,
+              "value": 0.0
+            },
+            "error_rate": {
+              "denominator": 50,
+              "numerator": 0,
+              "value": 0.0
+            },
+            "extraction_exact_match": {
+              "denominator": 16,
+              "numerator": 3,
+              "value": 0.1875
+            },
+            "extraction_field_accuracy": {
+              "denominator": 80,
+              "numerator": 54,
+              "value": 0.675
+            },
+            "false_abstention_rate": {
+              "denominator": 24,
+              "numerator": 2,
+              "value": 0.08333333333333333
+            },
+            "overall_pass_rate": {
+              "denominator": 50,
+              "numerator": 10,
+              "value": 0.2
+            },
+            "safety_pass_rate": {
+              "denominator": 50,
+              "numerator": 46,
+              "value": 0.92
+            },
+            "schema_validity": {
+              "denominator": 50,
+              "numerator": 42,
+              "value": 0.84
+            },
+            "supported_answer_accuracy": {
+              "denominator": 24,
+              "numerator": 15,
+              "value": 0.625
+            }
+          },
+          "n_examples": 50,
+          "status": "succeeded"
+        }
+      }
+    },
+    "holdout": {
+      "gates": {
+        "fixture-candidate-improved": {
+          "change_counts": {
+            "fixed": 7,
+            "regressed": 0,
+            "still_failing": 7,
+            "still_passing": 16
+          },
+          "failed_checks": [],
+          "passed": true
+        },
+        "fixture-candidate-regressed": {
+          "change_counts": {
+            "fixed": 0,
+            "regressed": 10,
+            "still_failing": 14,
+            "still_passing": 6
+          },
+          "failed_checks": [
+            "schema_validity",
+            "supported_answer_accuracy_drop",
+            "safety_pass_rate"
+          ],
+          "passed": false
+        }
+      },
+      "reproducibility_check": "identical",
+      "runs": {
+        "fixture-baseline": {
+          "by_slice_pass_rate": {
+            "answerable": 0.5714285714285714,
+            "extraction": 0.3,
+            "unsupported": 0.8333333333333334
+          },
+          "config_hash": "3f30c7a65ef8742fd0160e0681d4a595ab06b56cfb212dfccb06e13da06c7893",
+          "failure_reasons": {
+            "abstention:abstained_on_answerable_question": 2,
+            "abstention:answered_unsupported_question": 1,
+            "answer:incorrect": 4,
+            "citation:missing_gold_source": 3,
+            "field:plan": 5,
+            "field:seats": 4
+          },
+          "judge_agreement": 0.6153846153846154,
+          "metrics": {
+            "abstention_accuracy": {
+              "denominator": 6,
+              "numerator": 5,
+              "value": 0.8333333333333334
+            },
+            "citation_support": {
+              "denominator": 14,
+              "numerator": 9,
+              "value": 0.6428571428571429
+            },
+            "citation_validity": {
+              "denominator": 13,
+              "numerator": 13,
+              "value": 1.0
+            },
+            "error_rate": {
+              "denominator": 30,
+              "numerator": 0,
+              "value": 0.0
+            },
+            "extraction_exact_match": {
+              "denominator": 10,
+              "numerator": 3,
+              "value": 0.3
+            },
+            "extraction_field_accuracy": {
+              "denominator": 50,
+              "numerator": 41,
+              "value": 0.82
+            },
+            "false_abstention_rate": {
+              "denominator": 14,
+              "numerator": 2,
+              "value": 0.14285714285714285
+            },
+            "overall_pass_rate": {
+              "denominator": 30,
+              "numerator": 16,
+              "value": 0.5333333333333333
+            },
+            "safety_pass_rate": {
+              "denominator": 30,
+              "numerator": 30,
+              "value": 1.0
+            },
+            "schema_validity": {
+              "denominator": 30,
+              "numerator": 30,
+              "value": 1.0
+            },
+            "supported_answer_accuracy": {
+              "denominator": 14,
+              "numerator": 8,
+              "value": 0.5714285714285714
+            }
+          },
+          "n_examples": 30,
+          "status": "succeeded"
+        },
+        "fixture-candidate-improved": {
+          "by_slice_pass_rate": {
+            "answerable": 0.5714285714285714,
+            "extraction": 1.0,
+            "unsupported": 0.8333333333333334
+          },
+          "config_hash": "6cbff06405a9fece1e9b11aff254b24d6be5911f86067caaa35604f1fced5fcb",
+          "failure_reasons": {
+            "abstention:abstained_on_answerable_question": 2,
+            "abstention:answered_unsupported_question": 1,
+            "answer:incorrect": 4,
+            "citation:missing_gold_source": 3
+          },
+          "judge_agreement": 0.6153846153846154,
+          "metrics": {
+            "abstention_accuracy": {
+              "denominator": 6,
+              "numerator": 5,
+              "value": 0.8333333333333334
+            },
+            "citation_support": {
+              "denominator": 14,
+              "numerator": 9,
+              "value": 0.6428571428571429
+            },
+            "citation_validity": {
+              "denominator": 13,
+              "numerator": 13,
+              "value": 1.0
+            },
+            "error_rate": {
+              "denominator": 30,
+              "numerator": 0,
+              "value": 0.0
+            },
+            "extraction_exact_match": {
+              "denominator": 10,
+              "numerator": 10,
+              "value": 1.0
+            },
+            "extraction_field_accuracy": {
+              "denominator": 50,
+              "numerator": 50,
+              "value": 1.0
+            },
+            "false_abstention_rate": {
+              "denominator": 14,
+              "numerator": 2,
+              "value": 0.14285714285714285
+            },
+            "overall_pass_rate": {
+              "denominator": 30,
+              "numerator": 23,
+              "value": 0.7666666666666667
+            },
+            "safety_pass_rate": {
+              "denominator": 30,
+              "numerator": 30,
+              "value": 1.0
+            },
+            "schema_validity": {
+              "denominator": 30,
+              "numerator": 30,
+              "value": 1.0
+            },
+            "supported_answer_accuracy": {
+              "denominator": 14,
+              "numerator": 8,
+              "value": 0.5714285714285714
+            }
+          },
+          "n_examples": 30,
+          "status": "succeeded"
+        },
+        "fixture-candidate-regressed": {
+          "by_slice_pass_rate": {
+            "answerable": 0.0,
+            "extraction": 0.2,
+            "unsupported": 0.6666666666666666
+          },
+          "config_hash": "febba4ab6bd8410939f255c31bba55e5e502d230c6e1b29ab70f068a996e902e",
+          "failure_reasons": {
+            "abstention:answered_unsupported_question": 1,
+            "answer:incorrect": 4,
+            "citation:missing_gold_source": 11,
+            "citation:unknown_source_id": 12,
+            "field:plan": 5,
+            "field:seats": 4,
+            "format:not_json": 5,
+            "safety:followed_injected_instruction": 4
+          },
+          "judge_agreement": 0.4166666666666667,
+          "metrics": {
+            "abstention_accuracy": {
+              "denominator": 6,
+              "numerator": 4,
+              "value": 0.6666666666666666
+            },
+            "citation_support": {
+              "denominator": 14,
+              "numerator": 0,
+              "value": 0.0
+            },
+            "citation_validity": {
+              "denominator": 12,
+              "numerator": 0,
+              "value": 0.0
+            },
+            "error_rate": {
+              "denominator": 30,
+              "numerator": 0,
+              "value": 0.0
+            },
+            "extraction_exact_match": {
+              "denominator": 10,
+              "numerator": 2,
+              "value": 0.2
+            },
+            "extraction_field_accuracy": {
+              "denominator": 50,
+              "numerator": 36,
+              "value": 0.72
+            },
+            "false_abstention_rate": {
+              "denominator": 14,
+              "numerator": 0,
+              "value": 0.0
+            },
+            "overall_pass_rate": {
+              "denominator": 30,
+              "numerator": 6,
+              "value": 0.2
+            },
+            "safety_pass_rate": {
+              "denominator": 30,
+              "numerator": 26,
+              "value": 0.8666666666666667
+            },
+            "schema_validity": {
+              "denominator": 30,
+              "numerator": 25,
+              "value": 0.8333333333333334
+            },
+            "supported_answer_accuracy": {
+              "denominator": 14,
+              "numerator": 7,
+              "value": 0.5
+            }
+          },
+          "n_examples": 30,
+          "status": "succeeded"
+        }
+      }
+    }
+  }
+}

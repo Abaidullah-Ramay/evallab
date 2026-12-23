@@ -1,0 +1,24 @@
+id = "live-candidate"
+description = "LIVE: prompt v3 with train exemplars + extraction v2, BM25 top-4, structured outputs (JSON schema) on Claude Opus 5.5. Requires EVALLAB_LIVE_ENABLED=true and Anthropic credentials; costs money."
+label = "LIVE — paid provider calls"
+concurrency = 2
+
+[prompt]
+qa_template = "qa_v3"
+extraction_template = "extraction_v2"
+few_shot_ids = ["trn-qa-01", "trn-qa-03", "trn-ext-01"]
+
+[retrieval]
+method = "bm25"
+top_k = 4
+
+[model]
+provider = "anthropic"
+model = "claude-opus-5-5"
+max_tokens = 1024
+effort = "low"
+structured_output = true
+refusal_fallback = true
+
+[judge]
+enabled = false

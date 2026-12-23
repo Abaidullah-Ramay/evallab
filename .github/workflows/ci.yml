@@ -1,0 +1,43 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.5"
+      - name: Install (locked)
+        run: uv sync --python 3.12 --extra ui --locked
+      - name: Dataset matches generator
+        run: uv run evallab seed --check
+      - name: Lint and format
+        run: |
+          uv run ruff check src tests ui scripts
+          uv run ruff format --check src tests ui scripts
+      - name: Type check
+        run: uv run mypy
+      - name: Tests (no network, no keys; live test skips)
+        run: uv run pytest -q
+      - name: Fixture demo gate
+        run: uv run evallab demo
+      - name: API smoke (real server on loopback)
+        run: uv run python scripts/api_smoke.py
+
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t evallab:ci .

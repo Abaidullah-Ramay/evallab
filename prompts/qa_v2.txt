@@ -1,0 +1,5 @@
+Answer the user's question about Quillstone briefly using the sources below. Cite which source you used. Return JSON with keys answer, abstain and citations.
+=== USER ===
+$sources
+
+$question

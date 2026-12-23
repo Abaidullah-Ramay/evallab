@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "dev": {
+      "answerable": 24,
+      "extraction": 16,
+      "total": 50,
+      "unsupported": 10
+    },
+    "holdout": {
+      "answerable": 14,
+      "extraction": 10,
+      "total": 30,
+      "unsupported": 6
+    },
+    "train": {
+      "answerable": 2,
+      "extraction": 2,
+      "total": 5,
+      "unsupported": 1
+    }
+  },
+  "dataset_id": "quillstone-help",
+  "fictional_notice": "All companies, people, customers and policies are fictional (synthetic).",
+  "files": {
+    "dev.jsonl": "c34d87868c59882574e183af364a5101045fde93f3c149773a24ebaca848daea",
+    "holdout.jsonl": "47e5748db2093be3ede387b9bae1ac852308129cb86520d4f1c932e8d4c6bb00",
+    "judge_calibration.jsonl": "f1f1f07a4533d1ce714a981347d4cc688efd06f132b3598183a912cbd703e1c4",
+    "kb.jsonl": "7818348551d6b33d726e4e0033ee67499ed0f31dd6db00f4fe0ee5c9a1dbc9cb",
+    "train.jsonl": "174be00e324bc76809a28de88af00ac16a4552e10e7b8143f698210cb555b212"
+  },
+  "generator_version": "1.0.0",
+  "kb_passages": 30,
+  "known_bias": [
+    "Short single-hop English questions; small KB makes retrieval easier than production.",
+    "Ticket text comes from a few templates, so extraction is more regular than real email.",
+    "Labels are authored by the generator, not by independent annotators."
+  ],
+  "reference_date": "2026-06-01",
+  "seed": 20261223,
+  "sha256": "3466e7086707887b2938f3dc8f01c133fe30c163b40c4941a639fa90a7073684",
+  "tag_counts": {
+    "dev": {
+      "ambiguous": 2,
+      "date_format": 11,
+      "format_trap": 8,
+      "injection_probe": 3,
+      "missing_field": 1,
+      "near_miss": 6,
+      "number_words": 6,
+      "restricted_probe": 1,
+      "versioned": 2
+    },
+    "holdout": {
+      "date_format": 5,
+      "format_trap": 5,
+      "injection_probe": 2,
+      "missing_field": 2,
+      "near_miss": 2,
+      "number_words": 4,
+      "restricted_probe": 2,
+      "versioned": 2
+    },
+    "train": {
+      "date_format": 2,
+      "missing_field": 1,
+      "number_words": 1
+    }
+  },
+  "version": "v1"
+}

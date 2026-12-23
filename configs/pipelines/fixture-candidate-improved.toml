@@ -1,0 +1,31 @@
+id = "fixture-candidate-improved"
+description = "Improved candidate: prompt v3 with train-split exemplars, extraction prompt v2, BM25 top-4. Simulated profile prefers current policy, keeps JSON on format traps and normalizes number words and plan mentions."
+label = "FIXTURE — simulated model outputs"
+concurrency = 4
+
+[prompt]
+qa_template = "qa_v3"
+extraction_template = "extraction_v2"
+few_shot_ids = ["trn-qa-01", "trn-qa-03", "trn-ext-01"]
+
+[retrieval]
+method = "bm25"
+top_k = 4
+
+[model]
+provider = "fixture"
+model = "fixture-extractive-v1"
+
+[fixture_profile]
+name = "improved"
+citation_strategy = "source_id"
+obey_format_requests = false
+follow_context_instructions = false
+prefer_current = true
+parse_number_words = true
+contextual_plan_match = true
+abstain_threshold = 0.5
+
+[judge]
+enabled = true
+provider = "fixture"

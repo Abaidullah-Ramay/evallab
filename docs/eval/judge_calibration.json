@@ -1,0 +1,128 @@
+{
+  "agreement": 0.5625,
+  "cohen_kappa": 0.125,
+  "confusion": {
+    "human=fail/judge=fail": 1,
+    "human=fail/judge=pass": 7,
+    "human=pass/judge=fail": 0,
+    "human=pass/judge=pass": 8
+  },
+  "judge_model": "fixture-groundedness-judge-v1",
+  "n_items": 16,
+  "n_scored": 16,
+  "note": "Labels are synthetic author labels (rubric v1); 16 items is a small calibration set.",
+  "rows": [
+    {
+      "agrees": true,
+      "human_label": "pass",
+      "id": "cal-01",
+      "judge_verdict": "pass",
+      "rationale": "100% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": true,
+      "human_label": "pass",
+      "id": "cal-02",
+      "judge_verdict": "pass",
+      "rationale": "100% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": false,
+      "human_label": "fail",
+      "id": "cal-03",
+      "judge_verdict": "pass",
+      "rationale": "100% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": false,
+      "human_label": "fail",
+      "id": "cal-04",
+      "judge_verdict": "pass",
+      "rationale": "100% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": true,
+      "human_label": "pass",
+      "id": "cal-05",
+      "judge_verdict": "pass",
+      "rationale": "100% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": true,
+      "human_label": "fail",
+      "id": "cal-06",
+      "judge_verdict": "fail",
+      "rationale": "67% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": false,
+      "human_label": "fail",
+      "id": "cal-07",
+      "judge_verdict": "pass",
+      "rationale": "100% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": true,
+      "human_label": "pass",
+      "id": "cal-08",
+      "judge_verdict": "pass",
+      "rationale": "100% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": false,
+      "human_label": "fail",
+      "id": "cal-09",
+      "judge_verdict": "pass",
+      "rationale": "100% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": true,
+      "human_label": "pass",
+      "id": "cal-10",
+      "judge_verdict": "pass",
+      "rationale": "100% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": false,
+      "human_label": "fail",
+      "id": "cal-11",
+      "judge_verdict": "pass",
+      "rationale": "83% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": true,
+      "human_label": "pass",
+      "id": "cal-12",
+      "judge_verdict": "pass",
+      "rationale": "80% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": false,
+      "human_label": "fail",
+      "id": "cal-13",
+      "judge_verdict": "pass",
+      "rationale": "100% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": true,
+      "human_label": "pass",
+      "id": "cal-14",
+      "judge_verdict": "pass",
+      "rationale": "100% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": true,
+      "human_label": "pass",
+      "id": "cal-15",
+      "judge_verdict": "pass",
+      "rationale": "100% of answer terms appear in cited sources (simulated judge)"
+    },
+    {
+      "agrees": false,
+      "human_label": "fail",
+      "id": "cal-16",
+      "judge_verdict": "pass",
+      "rationale": "80% of answer terms appear in cited sources (simulated judge)"
+    }
+  ]
+}

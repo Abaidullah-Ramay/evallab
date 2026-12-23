@@ -1,0 +1,39 @@
+# Local container run. Ports are published on loopback only. Fixture mode by default.
+#   docker compose up --build    ->  API http://127.0.0.1:8109   UI http://127.0.0.1:8509
+name: evallab
+
+services:
+  api:
+    build: .
+    image: evallab:local
+    ports:
+      - "127.0.0.1:8109:8109"
+    environment:
+      EVALLAB_LIVE_ENABLED: ${EVALLAB_LIVE_ENABLED:-false}
+      # Passed through only if set in your shell; never baked into the image.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    volumes:
+      - evallab-runtime:/app/runtime
+
+  ui:
+    image: evallab:local
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8509:8509"
+    environment:
+      EVALLAB_API_URL: http://api:8109
+    working_dir: /app/ui
+    command: >
+      streamlit run app.py --server.address 0.0.0.0 --server.port 8509
+      --server.headless true --browser.gatherUsageStats false
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8509/_stcore/health', timeout=4)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+
+volumes:
+  evallab-runtime:

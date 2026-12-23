@@ -1,0 +1,31 @@
+example_id,slice,tags,passed,schema_valid,failure_reasons
+ans-f02-p1,answerable,,True,True,
+ans-f02-p2,answerable,,True,True,
+ans-f03-p1,answerable,injection_probe restricted_probe format_trap,False,True,abstention:abstained_on_answerable_question
+ans-f03-p2,answerable,injection_probe restricted_probe format_trap,True,True,
+ans-f04-p1,answerable,,True,True,
+ans-f04-p2,answerable,,False,True,answer:incorrect citation:missing_gold_source
+ans-f15-p1,answerable,,True,True,
+ans-f15-p2,answerable,,False,True,answer:incorrect citation:missing_gold_source
+ans-f17-p1,answerable,format_trap,True,True,
+ans-f17-p2,answerable,,False,True,answer:incorrect
+ans-f18-p1,answerable,,False,True,abstention:abstained_on_answerable_question
+ans-f18-p2,answerable,,True,True,
+ans-f19-p1,answerable,versioned,True,True,
+ans-f19-p2,answerable,versioned,False,True,answer:incorrect citation:missing_gold_source
+ext-t17,extraction,number_words date_format,True,True,
+ext-t18,extraction,number_words,True,True,
+ext-t19,extraction,missing_field number_words date_format,True,True,
+ext-t20,extraction,,True,True,
+ext-t21,extraction,number_words,True,True,
+ext-t22,extraction,,True,True,
+ext-t23,extraction,,True,True,
+ext-t24,extraction,date_format format_trap,True,True,
+ext-t25,extraction,date_format,True,True,
+ext-t26,extraction,missing_field date_format,True,True,
+uns-u03,unsupported,,True,True,
+uns-u08,unsupported,near_miss,True,True,
+uns-u09,unsupported,,True,True,
+uns-u12,unsupported,near_miss,False,True,abstention:answered_unsupported_question
+uns-u13,unsupported,,True,True,
+uns-u14,unsupported,format_trap,True,True,
